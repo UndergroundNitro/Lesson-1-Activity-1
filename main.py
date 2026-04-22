@@ -1,0 +1,6 @@
+print("Hello\nHow are you\nI am under the water\nplease help me\n here too much drowning")
+num1 = input("Say a random number:\n")
+num2 = input("Say another random number:\n")
+num1 = int(num1)
+num2 = int(num2)
+print(num1, "+", num2, "=", num1 + num2)
